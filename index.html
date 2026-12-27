@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MTFARM | Royale Online Bot ve Royale2 Bot Otomasyon Sistemi</title>
+  <meta name="description" content="MTFARM, MEmu Player uyumlu Royale Online ve Royale2 otomatik farm botudur. Çoklu oturum, monolit ve maden farmı, akıllı item toplama ve otomatik yeniden giriş.">
+  <meta name="keywords" content="MTFARM, MTFARM bot, Royale Online bot, Royale2 bot, Royale Online farm botu, MEmu Player bot, monolit farmı, maden farmı">
+  <meta name="author" content="MTFARM">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#090c10">
+  <link rel="canonical" href="https://yeniceri0841-afk.github.io/MTFARM/">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="MTFARM">
+  <meta property="og:title" content="MTFARM | Royale Online Bot ve Royale2 Bot">
+  <meta property="og:description" content="Farmını MTFARM'a bırak. MEmu Player uyumlu otomatik farm sistemi.">
+  <meta property="og:url" content="https://yeniceri0841-afk.github.io/MTFARM/">
+  <meta property="og:image" content="https://yeniceri0841-afk.github.io/MTFARM/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MTFARM | Royale Online Bot ve Royale2 Bot">
+  <meta name="twitter:description" content="Farmını MTFARM'a bırak. MEmu Player uyumlu otomatik farm sistemi.">
+  <meta name="twitter:image" content="https://yeniceri0841-afk.github.io/MTFARM/images/og-image.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "MTFARM",
+        "url": "https://yeniceri0841-afk.github.io/MTFARM/",
+        "inLanguage": "tr"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "MTFARM",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Windows",
+        "description": "MEmu Player uyumlu Royale Online ve Royale2 otomatik farm sistemi.",
+        "url": "https://yeniceri0841-afk.github.io/MTFARM/",
+        "downloadUrl": "https://github.com/yeniceri0841-afk/MTFARM/releases/latest/download/MTFARM.zip",
+        "image": "https://yeniceri0841-afk.github.io/MTFARM/images/og-image.png"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4z"/></symbol>
+    <symbol id="dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></symbol>
+  </svg>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#ana-sayfa" class="logo" aria-label="MTFARM ana sayfa">
+        <img src="images/logo.png" alt="MTFARM logosu" width="38" height="38">
+        <span>MT<b>FARM</b></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Ana menü">
+        <a href="#ana-sayfa">Ana Sayfa</a>
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#ekranlar">Ekranlar</a>
+        <a href="#kurulum">Kurulum</a>
+        <a href="#lisanslar">Lisanslar</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-red btn-sm nav-dl" href="https://github.com/yeniceri0841-afk/MTFARM/releases/latest/download/MTFARM.zip">
+          <svg class="ico"><use href="#dl"/></svg>MTFARM'I İNDİR
+        </a>
+        <a class="tg-icon" href="https://t.me/Baybarsmt" target="_blank" rel="noopener" aria-label="Telegram">
+          <svg class="ico"><use href="#tg"/></svg>
+        </a>
+        <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="ana-sayfa">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge">ROYALE ONLINE BOT • ROYALE2 BOT</span>
+          <h1>Farmını <span class="red">MTFARM'a</span> bırak.</h1>
+          <p class="lead">MTFARM, MEmu Player ile uyumlu otomatik farm sistemidir. Karakterlerini tek panelden yönet; slot, monolit ve maden farmını, item toplamayı ve yeniden girişi MTFARM senin yerine yapsın.</p>
+          <div class="hero-btns">
+            <a class="btn btn-red" href="https://github.com/yeniceri0841-afk/MTFARM/releases/latest/download/MTFARM.zip">
+              <svg class="ico"><use href="#dl"/></svg>MTFARM'I İNDİR
+            </a>
+            <a class="btn btn-red" href="#lisanslar">LİSANS SATIN AL</a>
+            <a class="link-more" href="#ozellikler">Tüm özellikleri incele →</a>
+          </div>
+          <ul class="checks">
+            <li>✓ Kolay kurulum</li>
+            <li>✓ Hesap şifresi istemez</li>
+            <li>✓ Uzun süreli kullanım</li>
+          </ul>
+        </div>
+        <figure class="video-frame">
+          <img src="images/tanitim-placeholder.png" alt="MTFARM tanıtım videosu" width="1280" height="720">
+          <figcaption>TANITIM VİDEOSU</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="ozellikler">
+      <div class="container">
+        <div class="sec-head">
+          <span class="kicker">ÖZELLİKLER</span>
+          <h2>MTFARM Özellikleri</h2>
+          <p>Farm sürecinin her adımı için geliştirilmiş araçlar tek panelde.</p>
+        </div>
+        <div class="features">
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Çoklu Oturum Desteği</h3><p>12 client'e kadar farm desteği sunar.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M7 8a4 4 0 1 0 0 8c3 0 7-8 10-8a4 4 0 1 1 0 8c-3 0-7-8-10-8z"/></svg></div><h3>Kesintisiz Farm</h3><p>Uzun süre kesintisiz farm yapabilir ve Sürgün dahil tüm haritalarda kullanılabilir.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M8 21 9 6l3-3 3 3 1 15zM5 21h14"/></svg></div><h3>Monolit Farmı</h3><p>Kaydettiğiniz rota üzerinde monolit farmı yapar.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M14 10 4 20M8 4c5-1 10 2 12 8-3-2-7-3-10-3z"/></svg></div><h3>Maden Farmı</h3><p>Seçtiğiniz rota veya alan içerisinde istenilen madenleri kazar.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Range Koruması</h3><p>Belirlediğiniz Range alanının dışına çıkmadan oda ve koridor farmı yapar.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><h3>Otomatik EXP Bağışı</h3><p>EXP %50 dolduğunda otomatik EXP bağışı gerçekleştirir.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 8v7l-4 2v-9z"/></svg></div><h3>Akıllı Item Toplama</h3><p>Pet gerektirmeden gelişmiş filtre sistemiyle sadece istenilen itemleri toplar.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11zM9 12h6M12 9v6"/></svg></div><h3>Otomatik Canlanma</h3><p>Karakter öldüğünde otomatik yeniden canlanır ve farma devam eder.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg></div><h3>Otomatik Yeniden Giriş</h3><p>Bağlantı kopması veya oyundan atılma durumunda yeniden giriş yaparak farmı sürdürür.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 2.5 2.5 7zM10 13l5-5"/></svg></div><h3>Telegram</h3><p>Ölüp canlanmada Telegram'dan bildirim gelir.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4"/></svg></div><h3>Oyun Dosyalarına Müdahale Etmez</h3><p>Oyun dosyalarına ve kaynak kodlarına müdahale etmeden çalışır.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h3>Hesap Bilgilerinizi İstemez</h3><p>Hesap ID'nizi veya şifrenizi istemez ve bu bilgilere erişmez.</p></article>
+          <article class="card feature"><div class="f-ico"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Kolay Kurulum ve Kullanım</h3><p>Desteklenen emülatörü seçip ayarlarınızı yaptıktan sonra sistemi kullanmaya başlayabilirsiniz.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ekranlar">
+      <div class="container">
+        <div class="sec-head">
+          <span class="kicker">EKRANLAR</span>
+          <h2>Panel Ekranları</h2>
+          <p>MTFARM kontrol panelinden görüntüler.</p>
+        </div>
+        <div class="gallery">
+          <figure class="card shot"><button type="button" class="zoom" aria-label="Panel görseli 1'i büyüt"><img src="images/ekran-1.png" alt="MTFARM panel görseli 1" width="1280" height="800" loading="lazy"></button></figure>
+          <figure class="card shot"><button type="button" class="zoom" aria-label="Panel görseli 2'yi büyüt"><img src="images/ekran-2.png" alt="MTFARM panel görseli 2" width="1280" height="800" loading="lazy"></button></figure>
+          <figure class="card shot"><button type="button" class="zoom" aria-label="Panel görseli 3'ü büyüt"><img src="images/ekran-3.png" alt="MTFARM panel görseli 3" width="1280" height="800" loading="lazy"></button></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="kurulum">
+      <div class="container">
+        <div class="sec-head">
+          <span class="kicker">KURULUM</span>
+          <h2>Kurulum Rehberi</h2>
+          <p>6 adımda MTFARM'ı kullanmaya başlayın.</p>
+        </div>
+        <ol class="steps">
+          <li class="card step"><span class="num">1</span><div class="step-text"><h3>Masaüstü görüntü ayarları</h3><p>Masaüstü görüntü ayarlarında ölçeği %100, çözünürlüğü 1920x1080 yapın.</p></div><img src="images/kurulum-1.png" alt="Kurulum adımı 1" width="960" height="540" loading="lazy"></li>
+          <li class="card step"><span class="num">2</span><div class="step-text"><h3>MEmu Player ayarları</h3><p>MEmu Player çözünürlüğünü Özelleştir seçeneğiyle 960x540, DPI değerini 180 ve kare hızını 60 FPS olarak ayarlayın.</p></div><img src="images/kurulum-2.png" alt="Kurulum adımı 2" width="960" height="540" loading="lazy"></li>
+          <li class="card step"><span class="num">3</span><div class="step-text"><h3>MTFARM'ı indirin</h3><p>MTFARM'ın son sürümünü indirin.</p><a class="btn btn-red btn-sm" href="https://github.com/yeniceri0841-afk/MTFARM/releases/latest/download/MTFARM.zip"><svg class="ico"><use href="#dl"/></svg>MTFARM'I İNDİR</a></div><img src="images/kurulum-3.png" alt="Kurulum adımı 3" width="960" height="540" loading="lazy"></li>
+          <li class="card step"><span class="num">4</span><div class="step-text"><h3>Dosyayı klasöre çıkartın</h3><p>İndirdiğiniz ZIP/RAR dosyasını klasöre çıkartın.</p></div><img src="images/kurulum-4.png" alt="Kurulum adımı 4" width="960" height="540" loading="lazy"></li>
+          <li class="card step"><span class="num">5</span><div class="step-text"><h3>Programı çalıştırın</h3><p>MTFARM otomasyon programını çalıştırın.</p></div><img src="images/kurulum-5.png" alt="Kurulum adımı 5" width="960" height="540" loading="lazy"></li>
+          <li class="card step"><span class="num">6</span><div class="step-text"><h3>Lisansınızı aktive edin</h3><p>Satın aldığınız lisans anahtarını aktive ederek botu açın.</p></div><img src="images/kurulum-6.png" alt="Kurulum adımı 6" width="960" height="540" loading="lazy"></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="lisanslar">
+      <div class="container">
+        <div class="sec-head">
+          <span class="kicker">LİSANSLAR</span>
+          <h2>Lisans Paketleri</h2>
+          <p>Size uygun süreyi seçin, lisansınızı Telegram üzerinden alın.</p>
+        </div>
+        <div class="licenses">
+          <article class="card license"><div class="days">1<small>GÜN</small></div><h3>1 Günlük Lisans</h3><p>MTFARM'ı denemek ve kısa süreli kullanım için.</p><a class="btn btn-outline" href="https://t.me/Baybarsmt" target="_blank" rel="noopener">Satın Al →</a></article>
+          <article class="card license"><div class="days">7<small>GÜN</small></div><h3>7 Günlük Lisans</h3><p>Bir hafta boyunca tüm MTFARM özellikleri.</p><a class="btn btn-outline" href="https://t.me/Baybarsmt" target="_blank" rel="noopener">Satın Al →</a></article>
+          <article class="card license featured"><span class="tag">AVANTAJLI</span><div class="days">30<small>GÜN</small></div><h3>30 Günlük Lisans</h3><p>Uzun süreli ve kesintisiz farm için.</p><a class="btn btn-red" href="https://t.me/Baybarsmt" target="_blank" rel="noopener">Satın Al →</a></article>
+        </div>
+        <a class="card tg-box" href="https://t.me/Baybarsmt" target="_blank" rel="noopener">
+          <span class="tg-big"><svg class="ico"><use href="#tg"/></svg></span>
+          <span class="tg-box-text"><strong>Telegram Üzerinden Satın Al</strong><small>Fiyat bilgisi ve lisans aktivasyonu için bize yazın.</small></span>
+          <span class="btn btn-red">@Baybarsmt →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="iletisim">
+      <div class="container">
+        <div class="sec-head">
+          <span class="kicker">İLETİŞİM</span>
+          <h2>Bizimle İletişime Geçin</h2>
+          <p>Sorularınız ve destek için Telegram'dan ulaşabilirsiniz.</p>
+        </div>
+        <a class="card contact" href="https://t.me/Baybarsmt" target="_blank" rel="noopener">
+          <span class="tg-big"><svg class="ico"><use href="#tg"/></svg></span>
+          <strong>@Baybarsmt</strong>
+          <small>Telegram'da mesaj gönder →</small>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© MTFARM • Royale Online otomasyon sistemi</div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden><img alt=""></div>
+  <script src="script.js"></script>
+</body>
+</html>

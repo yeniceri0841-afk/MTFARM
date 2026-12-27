@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeniceri0841-afk.github.io/MTFARM/sitemap.xml
