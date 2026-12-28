@@ -131,7 +131,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--red); outline-o
 .zoom:hover img { transform: scale(1.02); }
 
 .steps { display: grid; gap: 18px; }
-.step { display: grid; grid-template-columns: auto 1fr 340px; align-items: center; gap: 28px; padding: 20px 20px 20px 28px; }
+.step { display: grid; grid-template-columns: auto 1fr 420px; align-items: center; gap: 28px; padding: 20px 20px 20px 28px; }
 .num {
   width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center;
   background: var(--red); color: #fff; font-size: 24px; font-weight: 900; box-shadow: 0 8px 22px rgba(239, 68, 68, .3);
@@ -139,7 +139,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--red); outline-o
 .step-text h3 { font-size: 20px; margin-bottom: 6px; }
 .step-text p { color: var(--muted); }
 .step-text .btn { margin-top: 14px; }
-.step img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); }
+.step img { width: 100%; height: auto; object-fit: contain; border-radius: 12px; border: 1px solid var(--line); background: #11161f; }
 
 .licenses { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .license { position: relative; padding: 36px 28px 30px; text-align: center; display: flex; flex-direction: column; align-items: center; transition: transform .25s, border-color .25s; }
@@ -189,7 +189,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--red); outline-o
   .hero { padding: 50px 0 60px; }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .features { grid-template-columns: repeat(2, 1fr); }
-  .step { grid-template-columns: auto 1fr 240px; gap: 20px; }
+  .step { grid-template-columns: auto 1fr; gap: 16px; }
+  .step img { grid-column: 1 / -1; }
   .section { padding: 60px 0; }
 }
 @media (max-width: 720px) {
